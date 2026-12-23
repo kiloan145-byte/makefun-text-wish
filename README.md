@@ -15,4 +15,5 @@ its maker wishes they had sent to someone and never did — to
 python3 main.py
 ```
 
-Standard library only, deterministic, no network or model calls.
+Standard library only, deterministic, no network or model calls. The
+sentence is 144 characters, inside the 1–240 character gate.
