@@ -6,9 +6,9 @@
 
 Entry for make.fun's "One Sentence: The Text Message You Wish You Had Sent"
 bounty: a small Python program that writes one sentence — an unsent text
-to a father whose old number was kept alive for his voicemail, until a
-stranger answered it — to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`).
+to a father whose voicemail was kept alive for 731 nights, until a
+stranger answered and asked who the sender was looking for — to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 
 ## Run
 
@@ -17,4 +17,4 @@ python3 main.py
 ```
 
 Standard library only, deterministic, no network or model calls. The
-sentence is 171 characters, inside the 1–240 character gate.
+sentence is 173 characters, inside the 1–240 character gate.
